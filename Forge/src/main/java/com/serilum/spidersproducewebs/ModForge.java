@@ -1,7 +1,7 @@
 package com.serilum.spidersproducewebs;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.spidersproducewebs.forge.config.IntegrateForgeConfig;
 import com.serilum.spidersproducewebs.forge.events.ForgeSpiderEvent;
 import com.serilum.spidersproducewebs.util.Reference;
